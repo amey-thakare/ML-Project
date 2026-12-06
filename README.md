@@ -16,7 +16,7 @@ The base architecture (**WZS-LSTM**) combines a stacked multi-layer LSTM network
 
 ## Original Paper Authors
 * **Zhixin Huang**
-* **Jiaxiang Lin** *(Corresponding Author)*
+* **Jiaxiang Lin** 
 * **Lizheng Lin**
 * **Jianyun Chen**
 * **Liankai Zheng**
